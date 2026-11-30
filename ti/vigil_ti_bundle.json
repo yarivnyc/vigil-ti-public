@@ -1,22 +1,64 @@
 {
   "schema_version": 1,
-  "bundle_id": "2026-11-23",
-  "published_at": "2026-11-23T12:00:00Z",
+  "bundle_id": "2026-11-30",
+  "published_at": "2026-11-30T15:14:00Z",
   "bulletins": [
     {
-      "id": "take-five-microsoft-outage-2026-11",
-      "title": "Microsoft Outage Tech Support Impersonation",
-      "summary": "Scammers are exploiting recent Microsoft outages by contacting consumers and businesses offering fake assistance. Posing as IT help desks, banks, or police, they attempt to gain remote access, steal account credentials, or extract payments under the guise of restoring services.",
+      "id": "aarp-fake-bank-alert-2026-11",
+      "title": "Bank Impersonation Texts and Courier Pickups",
+      "summary": "Scammers send urgent SMS notifications claiming unusual charges or locked bank accounts to trick recipients into calling a fake fraud line. Callers then instruct targets to transfer funds into a 'safe' account or send a physical courier to collect cash and payment cards.",
       "severity": "high",
-      "source_name": "Take Five UK",
-      "source_url": "https://www.takefive-stopfraud.org.uk/news/scam-alert-microsoft-outage/",
+      "source_name": "AARP Fraud Watch",
+      "source_url": "https://www.aarp.org/money/scams-fraud/bank-impersonation-fake-text-messages-emails-calls/",
       "phrases": [
-        "help you regain access",
-        "restore your services",
-        "microsoft service outage",
-        "service outage support",
-        "technical support assistance",
-        "regain account access"
+        "account had been locked",
+        "locked due to unusual activity",
+        "click a link to verify",
+        "fraudulent activity on your account",
+        "transfer your funds for safekeeping",
+        "move it to a secure account",
+        "verify a large purchase",
+        "cut up your card"
+      ],
+      "typologies": [
+        "financial_impersonation",
+        "social_engineering"
+      ]
+    },
+    {
+      "id": "ftc-global-fraud-networks-2026-11",
+      "title": "Transnational Impersonation and Investment Schemes",
+      "summary": "International crime rings reach out via phone calls, SMS, and direct messages claiming victims missed jury duty or won an unclaimed sweepstakes or inheritance. Victims are coerced into sending money or depositing funds into fraudulent cryptocurrency schemes under legal or financial pressure.",
+      "severity": "high",
+      "source_name": "FTC",
+      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/11/share-your-scam-story-global-fraud-networks-and-you",
+      "phrases": [
+        "call about missing jury duty",
+        "missing jury duty",
+        "sweepstakes you won",
+        "inheritance you have to pay",
+        "crypto investment opportunity",
+        "demand money this way"
+      ],
+      "typologies": [
+        "government",
+        "investment"
+      ]
+    },
+    {
+      "id": "aarp-fake-tech-support-popup-2026-11",
+      "title": "Browser Virus Warning and Tech Support Transfer",
+      "summary": "Deceptive browser pop-ups trigger urgent audio warnings instructing users to call a fake Microsoft support line. Once on the phone, callers gain remote access and patch the victim through to an accomplice posing as a bank fraud investigator who demands funds be moved immediately.",
+      "severity": "high",
+      "source_name": "AARP Fraud Watch",
+      "source_url": "https://www.aarp.org/money/scams-fraud/fake-online-tech-support/",
+      "phrases": [
+        "do not turn off your computer",
+        "computer has been infected with a virus",
+        "hackers in your computer right now",
+        "hackers already were stealing from your account",
+        "move your funds to a new safe account",
+        "calling the hotline that is promoted"
       ],
       "typologies": [
         "tech_support",
@@ -24,105 +66,65 @@
       ]
     },
     {
-      "id": "ftc-grandkid-emergency-2026-11",
-      "title": "Grandparent and Family Emergency Phone Scams",
-      "summary": "Callers pose as panicked grandchildren or relatives claiming to be in an urgent crisis, such as an arrest or car accident. They plead for immediate bail or emergency funds while pressuring the victim to keep the call secret from other family members.",
-      "severity": "high",
-      "source_name": "FTC",
-      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams",
-      "phrases": [
-        "grandpa i need your help",
-        "im in trouble",
-        "i need money now",
-        "dont tell anyone",
-        "urgent money for bail",
-        "family emergency money",
-        "need immediate help"
-      ],
-      "typologies": [
-        "family_emergency",
-        "social_engineering"
-      ]
-    },
-    {
-      "id": "ftc-va-benefits-scams-2026-11",
-      "title": "VA Disability and Benefits Fast-Tracking Fraud",
-      "summary": "Fraudsters contact military veterans via phone, SMS, and direct message impersonating Department of Veterans Affairs personnel. They demand upfront fees with deceptive promises to guarantee a 100 percent disability rating or fast-track pending benefit claims.",
-      "severity": "high",
-      "source_name": "FTC",
-      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/11/three-new-tactics-scammers-use-go-after-va-benefits",
-      "phrases": [
-        "department of veterans affairs",
-        "fast tracking your benefits claim",
-        "100 percent disability rating",
-        "upfront fee for benefits",
-        "increase your va rating",
-        "va claim assistance fee"
-      ],
-      "typologies": [
-        "government",
-        "social_engineering"
-      ]
-    },
-    {
-      "id": "ftc-impersonator-scams-2026-11",
-      "title": "Federal Trade Commission Agency Impersonators",
-      "summary": "Imposters pose as Federal Trade Commission agents using fraudulent phone calls, messages, and spoofed websites. They convince targets that their identity has been compromised or that funds can be recovered if they transfer funds or disclose financial details.",
+      "id": "cafc-urgency-voice-social-engineering-2026-11",
+      "title": "Emergency Pressure and Voice Impersonation Schemes",
+      "summary": "Fraudsters contact consumers by phone and text message using urgency and AI voice cloning to impersonate trusted institutions and relatives. Callers manufacture high-pressure scenarios such as compromised accounts or urgent family bail to demand immediate payment.",
       "severity": "medium",
-      "source_name": "FTC",
-      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/11/how-spot-fake-ftc-websites-and-ftc-impersonators",
+      "source_name": "CAFC",
+      "source_url": "https://antifraudcentre-centreantifraude.ca/features-vedette/2026/10/spotting-fraud-reperer-fraude-eng.htm",
       "phrases": [
-        "federal trade commission agent",
-        "ftc investigation officer",
-        "official ftc notice",
-        "fake ftc website",
-        "recover lost funds",
-        "verify with the ftc"
+        "bank account has been compromised",
+        "loved one is in trouble",
+        "act immediately to avoid consequences",
+        "must act immediately",
+        "you owe money",
+        "imitate the voice of someone you know"
       ],
       "typologies": [
-        "government",
-        "financial_impersonation"
+        "social_engineering",
+        "family_emergency"
       ]
     }
   ],
   "keyword_delta": {
     "add_phrases": [
-      "grandpa i need your help",
-      "dont tell anyone",
-      "fast tracking your benefits claim",
-      "100 percent disability rating",
-      "help you regain access",
-      "restore your services",
-      "department of veterans affairs",
-      "federal trade commission agent",
-      "urgent money for bail"
+      "locked due to unusual activity",
+      "fraudulent activity on your account",
+      "transfer your funds for safekeeping",
+      "move it to a secure account",
+      "verify a large purchase",
+      "call about missing jury duty",
+      "crypto investment opportunity",
+      "do not turn off your computer",
+      "computer has been infected with a virus",
+      "move your funds to a new safe account"
     ],
     "add_compounds": [
       {
-        "label": "grandparent bail emergency",
+        "label": "bank_safekeeping_transfer",
         "all": [
-          "grandpa",
-          "trouble",
-          "money"
+          "safekeeping",
+          "account",
+          "transfer"
         ]
       },
       {
-        "label": "va benefits claim fee",
+        "label": "tech_support_virus_warning",
         "all": [
-          "disability",
-          "rating",
-          "fee"
+          "computer",
+          "infected",
+          "virus"
         ]
       },
       {
-        "label": "outage support recovery",
+        "label": "jury_duty_summons_threat",
         "all": [
-          "outage",
-          "restore",
-          "access"
+          "jury",
+          "duty",
+          "missing"
         ]
       }
     ]
   },
-  "gemini_context_snippet": "Active phone scams this week feature urgent family emergency calls claiming a grandchild needs bail, alongside service outage tech support impersonation and fraudulent VA representatives demanding upfront fees to increase disability ratings."
+  "gemini_context_snippet": "Active campaigns this week feature SMS and phone bank impersonation urging users to transfer funds to 'secure' accounts or hand over cards to couriers. Scammers also use browser virus alerts to cross-transfer victims into fake bank security hotlines, alongside ongoing missed jury duty and crypto investment lures."
 }

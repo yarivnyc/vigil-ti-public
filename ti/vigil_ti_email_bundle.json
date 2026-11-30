@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "bundle_id": "2026-11-29",
-  "published_at": "2026-11-29T16:56:42Z",
+  "bundle_id": "2026-11-30",
+  "published_at": "2026-11-30T15:14:10Z",
   "email_entries": [
     {
       "address": "cfo-payments@acme-corp-vendor.com",
@@ -103,595 +103,667 @@
       "trend_id": "rental-qa-fixture"
     },
     {
-      "domain": "supplemental-steps-cf49.abubakari-kalinyi23.workers.dev",
+      "domain": "kie3ei-5.lulitagood544305gw10tr7g.workers.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "meta-meluno-biz-dakaro-zupaki.pages.dev",
+      "domain": "kie3ei-7.lulitagood544305gw10tr7g.workers.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "qualification-attainment-baee.s2446-8c1.workers.dev",
+      "domain": "kie3ei-13.lulitagood544305gw10tr7g.workers.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "roblox.com.kz",
+      "domain": "ktp3ze-5.innapreston544306gwtjh64s.workers.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "correction-review-f66c.s2497.workers.dev",
+      "domain": "q1zjz-6lnmi2-xn9-yr4c-hapuo.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "ads-policy-warning-dashboard.pages.dev",
+      "domain": "sp5ct12-kelvuno-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "qenmero-mpt-fuzqelo-h4d9ka71.pages.dev",
+      "domain": "sp5ct12-ranzelo-biz-2k7.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "approval-excellence-ab15.s2450-690.workers.dev",
+      "domain": "sp5ct12-lumkuni-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "selliue-3ae-12.odakeegan74330j2.workers.dev",
+      "domain": "sp5ct12-kulvako-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "1amk1amna.pages.dev",
+      "domain": "sp5ct12-kelmako-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "selliue-3ae-6.odakeegan74330j2.workers.dev",
+      "domain": "sp5ct12-dorvuni-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "toolkit-collection-bec5.3512064.workers.dev",
+      "domain": "sp5ct12-zavmelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "xenluro-mpt-qunzari-r5x7ka63.pages.dev",
+      "domain": "sp5ct12-zolmavi-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "fog-computing.pages.dev",
+      "domain": "sp5ct12-kormelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "melrox-sinter-biz-darvik-gelvon-sp7ct12.pages.dev",
+      "domain": "sp5ct12-lormeko-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "widgets-media-c3ac.s2868.workers.dev",
+      "domain": "instagram-clone-simple.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "qualification-criterion-64c4.s2446-8c1.workers.dev",
+      "domain": "sp5ct12-zavkelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "qualification-prestige-45e2.s2447.workers.dev",
+      "domain": "sp5ct12-lumkori-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "meta-element-4yw.pages.dev",
+      "domain": "sp5ct12-velmuko-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "substantiating-accuracy-7513.s2472-4ac.workers.dev",
+      "domain": "sp5ct12-vazmero-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "ba7yxx-j9vfma-gdj-erc-ixpp.pages.dev",
+      "domain": "sp5ct12-vorkemi-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "qualification-merit-343b.s2447.workers.dev",
+      "domain": "blue-badge-operations.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "blue-checkmark.pages.dev",
+      "domain": "sp5ct12-varkori-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "selliue-3ae-9.odakeegan74330j2.workers.dev",
+      "domain": "sp5ct12-zorkuni-biz-crr.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "selliue-3ae-19.odakeegan74330j2.workers.dev",
+      "domain": "sp5ct12-durmeko-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "selliue-3ae-2.odakeegan74330j2.workers.dev",
+      "domain": "sp5ct12-delmori-biz-db8.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "project-cb5-yin.vercel.app",
+      "domain": "chanbomaydi-63746.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "selliue-3ae-4.odakeegan74330j2.workers.dev",
+      "domain": "sp5ct12-lumvori-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "selliue-3ae-3.odakeegan74330j2.workers.dev",
+      "domain": "sp5ct12-darzumi-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "lkiyt3ze-19.lowellcorine4441cr3.workers.dev",
+      "domain": "sp5ct12-lumrako-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "member1005.businesspartnerpage.com",
+      "domain": "f1oj-mut7gm-c7hao-4qwc5-8pex.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "lkiyt3ze-7.lowellcorine4441cr3.workers.dev",
+      "domain": "sp5ct12-murvani-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "member162.supportadminlive.com",
+      "domain": "sp5ct12-zurvelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "id3035.business-hub-agency.com",
+      "domain": "sp5ct12-vankori-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "id3037.business-hub-agency.com",
+      "domain": "sp5ct12-mavzaro-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "bkhhf-j2y-7t7y-r8d6u-26-09-2026-aa.pages.dev",
+      "domain": "4c51o-13y-j0d1-22uht-27-09-2026-hh.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "ifps62-jc1vcmhl7-arcadawebapps2.vercel.app",
+      "domain": "sp5ct12-molzari-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "credential-signet-3bf6.s3339.workers.dev",
+      "domain": "sp5ct12-davmelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "credential-excellence-9125.s3340.workers.dev",
+      "domain": "sp5ct12-kervulo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "jpd-wfnn-l7fbkc-td1-nevla.pages.dev",
+      "domain": "sp5ct12-zankuni-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "credential-compass-fa51.s3339.workers.dev",
+      "domain": "sp5ct12-vemkori-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "credential-authenticity-ee77.s3340.workers.dev",
+      "domain": "sp5ct12-korzavi-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "wvjpi-tt7-rsb9-wmtqq-26-09-2026-hh.pages.dev",
+      "domain": "sp5ct12-dulzelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "revalidate-consent-540b.s3344.workers.dev",
+      "domain": "sp5ct12-zavlori-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "revalidate-record-dc56.s3346.workers.dev",
+      "domain": "sp5ct12-larkavo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "d9kx6-xtu-94cc-m9kcf-26-09-2026-aa.pages.dev",
+      "domain": "sp5ct12-zurmavi-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "credential-keystone-8a01.s3339.workers.dev",
+      "domain": "sp5ct12-zorkavo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "8n1si-64m-qeyp-8b7l5-26-09-2026-aa.pages.dev",
+      "domain": "sp5ct12-vulmari-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "daqzelo-mpt-qunfari-p7d4ka82.pages.dev",
+      "domain": "meta-w86h.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "x4u0-xcupq-69rycm-5ivn-cu8vjc.pages.dev",
+      "domain": "iban-bu-q3fq.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "demonstrate-dedication-4c41.s3343.workers.dev",
+      "domain": "sp5ct12-zuvmari-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "qanzelo-mpt-zurvami-p4r7xe82.pages.dev",
+      "domain": "sp5ct12-zorkuni-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-delmaku-biz.pages.dev",
+      "domain": "sp5ct12-rulzavo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "q7n-31h-j0bvo-cq9a-bos-15rt5.pages.dev",
+      "domain": "sp5ct12-ravkuni-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "demonstrate-acumen-c5cd.s3342.workers.dev",
+      "domain": "sp5ct12-vemluko-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "credential-hallmark-ce30.s2444.workers.dev",
+      "domain": "sp5ct12-lumzori-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "revalidate-document-405a.s3346.workers.dev",
+      "domain": "sp5ct12-durvani-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "demonstrate-initiative-9d36.s3343.workers.dev",
+      "domain": "sp5ct12-kelvori-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "os4vj-lys-zyiv-bl4v7-26-09-2026-aa.pages.dev",
+      "domain": "american-luxury.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "member1004.businesspartnerpage.com",
+      "domain": "sp5ct12-mulkelo-biz-dk4.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "member1006.businesspartnerpage.com",
+      "domain": "spct-norquaventharium-1biz1-dramexolantis-xelzorianthus.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "credential-anchor-207e.s3339.workers.dev",
+      "domain": "sp5ct12-ravmori-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "credential-hallmark-9d6c.s3339.workers.dev",
+      "domain": "sp5ct12-davkelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "venzuri-mpt-qelfano-p4d9me81.pages.dev",
+      "domain": "sp5ct12-kurvelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "account-pxo4.vercel.app",
+      "domain": "sp5ct12-kulmavo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "account-fd7o.vercel.app",
+      "domain": "vaochinh-100.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "credential-sentinel-ca9e.s3339.workers.dev",
+      "domain": "sp5ct12-mervelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "revalidate-status-3f51.s3346.workers.dev",
+      "domain": "sp5ct12-mulzari-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "demonstrate-leadership-6d4d.s3343.workers.dev",
+      "domain": "sp5ct12-zavkuni-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "b6wrj-7r0-cn51-hxydd-26-09-2026-aa.pages.dev",
+      "domain": "businei-accon-797442.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "credential-vault-edff.s3339.workers.dev",
+      "domain": "sp5ct12-lavzuni-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-kormavi-biz.pages.dev",
+      "domain": "sp5ct12-zumkelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "demonstrate-accuracy-ef70.s3342.workers.dev",
+      "domain": "sp5ct12-vemkalo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "demonstrate-strength-62b7.s3343.workers.dev",
+      "domain": "sp5ct12-kurvuni-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "jgwlz-w6k-sg4r-mfso6-04-10-2026-hh.pages.dev",
+      "domain": "sp5ct12-dulmelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "instagram-clone-kappa-peach.vercel.app",
+      "domain": "voi-amexx.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "credential-signet-d290.s2444.workers.dev",
+      "domain": "sp5ct12-vankelo-biz-bym.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "credential-nexus-4b39.s3339.workers.dev",
+      "domain": "sp5ct12-ravlori-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "demonstrate-proficiency-fa35.s3342.workers.dev",
+      "domain": "sp5ct12-kelmori-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "credential-bastion-a67b.s3339.workers.dev",
+      "domain": "sp5ct12-mavkelo-biz-dul.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "ct07x-5pg-pawm-ojzg5-05-11-2026-aa.pages.dev",
+      "domain": "sp5ct12-zalvuni-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "data-nine-azure.vercel.app",
+      "domain": "sp5ct12-varkuni-biz-776.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-kurmero-biz.pages.dev",
+      "domain": "sp5ct12-mavkelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-lurmeko-biz.pages.dev",
+      "domain": "sp5ct12-markuvo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "wkp5f5-zspbz2-0yb9-7qgk-7a0693.pages.dev",
+      "domain": "sp5ct12-vorkavo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "member134.businesspartnerpage.com",
+      "domain": "sp5ct12-ravzuni-biz-4z4.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "bradesco.especialistajuridico.digital",
+      "domain": "sp5ct12-lumvero-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "defend-advise-sx50965.pages.dev",
+      "domain": "xoq7h-mj3-x9rd-6c8um-26-09-2026-aa.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "uphold-advise-xyxkjuo.pages.dev",
+      "domain": "sp5ct12-vemlako-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "assist-aided-7ox7drb.pages.dev",
+      "domain": "sp5ct12-kormuni-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "ads-v19l.vercel.app",
+      "domain": "sp5ct12-muzvari-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "9blvmz0qk710344-00g2awf7q715h5t-22ta75l09zao3k-06213667854.pages.dev",
+      "domain": "sp5ct12-vorkalo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "empower-boosts-db8anmw.pages.dev",
+      "domain": "zb1xn-kgs-qbf9-npxkz-26-09-2026-aa.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "aided-guide-dzhce6d.pages.dev",
+      "domain": "sp5ct12-morzelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "strnmtks.scvhnhrhs.workers.dev",
+      "domain": "meta-gkvm.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "aeqr3i-10.rheagerard691u9j2.workers.dev",
+      "domain": "qernavi-kxt-zelquro-a7x3hk48.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "interrogation-account-ff25.s2458.workers.dev",
+      "domain": "sp5ct12-kavmori-biz-bgo.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "lunfeni-mpt-qazvaro-p9d3me72.pages.dev",
+      "domain": "sp5ct12-mavzuni-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "foster-relief-w8sc37v.pages.dev",
+      "domain": "requen-84644.vercel.app",
+      "label": "OpenPhish reported domain",
+      "source": "openphish",
+      "trend_id": "openphish-feed"
+    },
+    {
+      "domain": "undian-shopee-787.blogspot.com",
+      "label": "OpenPhish reported domain",
+      "source": "openphish",
+      "trend_id": "openphish-feed"
+    },
+    {
+      "domain": "password.authenticationpaypal.com",
+      "label": "OpenPhish reported domain",
+      "source": "openphish",
+      "trend_id": "openphish-feed"
+    },
+    {
+      "domain": "tiawan2345.vercel.app",
+      "label": "OpenPhish reported domain",
+      "source": "openphish",
+      "trend_id": "openphish-feed"
+    },
+    {
+      "domain": "auth.properties",
+      "label": "OpenPhish reported domain",
+      "source": "openphish",
+      "trend_id": "openphish-feed"
+    },
+    {
+      "domain": "facebook-us.blogspot.com",
+      "label": "OpenPhish reported domain",
+      "source": "openphish",
+      "trend_id": "openphish-feed"
+    },
+    {
+      "domain": "financialalertsystem.com",
+      "label": "OpenPhish reported domain",
+      "source": "openphish",
+      "trend_id": "openphish-feed"
+    },
+    {
+      "domain": "miarrh.square.site",
+      "label": "OpenPhish reported domain",
+      "source": "openphish",
+      "trend_id": "openphish-feed"
+    },
+    {
+      "domain": "josecountertops.ca",
+      "label": "OpenPhish reported domain",
+      "source": "openphish",
+      "trend_id": "openphish-feed"
+    },
+    {
+      "domain": "wallpaperartisan.co.id",
+      "label": "OpenPhish reported domain",
+      "source": "openphish",
+      "trend_id": "openphish-feed"
+    },
+    {
+      "domain": "roblox.com.am",
+      "label": "OpenPhish reported domain",
+      "source": "openphish",
+      "trend_id": "openphish-feed"
+    },
+    {
+      "domain": "login-facebook-facebook.blogspot.com",
+      "label": "OpenPhish reported domain",
+      "source": "openphish",
+      "trend_id": "openphish-feed"
+    },
+    {
+      "domain": "firetop.chronogm.com",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
@@ -703,604 +775,1108 @@
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "credential-keystone-a89f.s2444.workers.dev",
+      "domain": "verdant-melomakarona-6fd754.netlify.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "abt3ert-6.burdetteskylar557onj2.workers.dev",
+      "domain": "mypostdelivery.com",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "approval-acclaim-80d0.s2450-690.workers.dev",
+      "domain": "dcumnt-fes-88e7.spcpartsblr.workers.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "supply-aided-ki4qd2e.pages.dev",
+      "domain": "upcmailfred.jimdofree.com",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "uba-eio.pages.dev",
+      "domain": "ff.garena.skin",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "tiny-band-25f7.s2464-1c5.workers.dev",
+      "domain": "pti-h29i.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "boosts-foster-60ssbjx.pages.dev",
+      "domain": "hhp-h29p.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "approval-recognition-0a53.s2450-690.workers.dev",
+      "domain": "zlw-h29w.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "6z5r6-5v7-snid-duiqf-08-10-2026-hh.pages.dev",
+      "domain": "tko-h29o.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "365securestation.com",
+      "domain": "sls-h29s.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "abcrt1-10.anthonyrobbie302rir3.workers.dev",
+      "domain": "oqg-h29g.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "roblox.com.pt",
+      "domain": "eyj-h29j.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "backing-stimulate-bcw790p.pages.dev",
+      "domain": "xsw-h29w.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "backed-defend-cqb3qvx.pages.dev",
+      "domain": "ryb-h29b.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "selliue-3ae-16.odakeegan74330j2.workers.dev",
+      "domain": "egn-h29n.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "vormuni-mpt-zanqavi-a4x7ka51.pages.dev",
+      "domain": "azw-h29w.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "bucolic-empanada-56167f.netlify.app",
+      "domain": "izq-h29q.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "aided-defend-er73cno.pages.dev",
+      "domain": "sharemyhtml.com",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "fx3ui-8fw-hcav-9jv9u-15-10-2026-aa.pages.dev",
+      "domain": "usb-h29b.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "ads-y3xc.vercel.app",
+      "domain": "facebook-login-page-clone-six.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "supplemental-topics-bc24.andrew-andrew23.workers.dev",
+      "domain": "hca-h29a.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "velkor-jyrex-29n11.pages.dev",
+      "domain": "mbpslb6fbm-ulvashentri-com.s22.hostcreators.sk",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "nurse-guide-x3gffsc.pages.dev",
+      "domain": "security-server--godslovelogs29.replit.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sustain-guide-tzfwmow.pages.dev",
+      "domain": "xic-h29c.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "c4n8x2q-05731-v9m6.pages.dev",
+      "domain": "kie3ei-19.lulitagood544305gw10tr7g.workers.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "view-lh1f3hae7.miambalasaret.sbs",
+      "domain": "ktp3ze-2.innapreston544306gwtjh64s.workers.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "strutsupportsystems.com",
+      "domain": "american-cacon.vercel.app",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "roblox.rw",
+      "domain": "facebooklogin19.blogspot.com",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sustain-uphold-k8k74jw.pages.dev",
+      "domain": "ev-dragder-christopher.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "nurse-sustain-bhwrik5.pages.dev",
+      "domain": "000000sunrise321836.godaddysites.com",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "rqvxn8p63-5m2w7zt-9j4d1g-vk2831.pages.dev",
+      "domain": "dierdre45-capital-us.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "ads-c3yv.vercel.app",
+      "domain": "roblox.ly",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "qualification-excellence-a87f.s2447.workers.dev",
+      "domain": "127ky.com",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "ads-hfvm.vercel.app",
+      "domain": "roblox.com.sy",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "dappmainnet-bjr.pages.dev",
+      "domain": "secure-netcoins.weebly.com",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "reverification-precision-5f5d.s2469-d81.workers.dev",
+      "domain": "ldapple-help.live",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "ads-kcye.vercel.app",
+      "domain": "logininstagram.blogspot.com",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "exoweb-six.vercel.app",
+      "domain": "accounts-f382048a.jkhjkjk.workers.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "kuc0inlgin2.gitbook.io",
+      "domain": "viewsdocus.sbs",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sfopr.github.io",
+      "domain": "sp5ct12-zermavi-biz-cvz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "9dben-pw4-aeki-cvf43-08-10-2026-aa.pages.dev",
+      "domain": "wk9dp-k22-s073-657u9-21-11-2026-aa.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "widgets-templates-428f.s2861.workers.dev",
+      "domain": "rrgb4-eta-1nx8-yi9tk-21-11-2026-aa.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "reverification-provenance-cdc3.s2467-05b.workers.dev",
+      "domain": "01ff3-tpn-9ch9-2v6vc-23-11-2026-aa.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "leedger-live-desktop.pages.dev",
+      "domain": "marvazi-mpt-quzfero-k4x5pe96.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "hidden-wave-ccb7.detobxtrskoxmaa.workers.dev",
+      "domain": "sp5ct12-korvumo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "lddger-live-desktop.pages.dev",
+      "domain": "qazveno-mpt-furlazi-p6d9ka73.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "afd-mujin-prod-f5f0cwamevcwdycy.a03.azurefd.net",
+      "domain": "sp5ct12-mervzelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "xfinity-voice-message.framer.website",
+      "domain": "sp5ct12-mavkori-biz-4g7.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "hadiahshopee552.blogspot.com",
+      "domain": "s8zx7-fjr-aex4-mbt1s-23-11-2026-aa.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "program-resmi67.blogspot.com",
+      "domain": "eaykc-s1t-s88z-1ins1-21-11-2026-aa.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp28ct11-rumzilo-biz-kavmoro.pages.dev",
+      "domain": "sp5ct12-lurkavi-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "ishajegath03.github.io",
+      "domain": "r5yr0-6kd-r9gk-qmk3y-28-09-2026-hh.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "timgig.dpdns.org",
+      "domain": "sp5ct12-rumzavo-biz-41z.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-venkori-biz.pages.dev",
+      "domain": "sp5ct12-zavkelo-biz-932.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-zermaku-biz.pages.dev",
+      "domain": "sp5ct12-lurvori-biz-b50.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "om5gl-mn8-ptzl-zh95x-13-11-2026-aa.pages.dev",
+      "domain": "sp5ct12-dazvori-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-kavzumi-biz.pages.dev",
+      "domain": "sp5ct12-zavkumo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-zorkuni-biz-9xs.pages.dev",
+      "domain": "mj5zwh-992e-95v-wu7-rvsl.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-melvako-biz.pages.dev",
+      "domain": "sp5ct12-zorkelo-biz-5yy.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "p43he-he4-op3k-yhhy6-13-11-2026-aa.pages.dev",
+      "domain": "mavfeni-mpt-zunviro-k8x9pe51.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-morkelo-biz.pages.dev",
+      "domain": "sp5ct12-zumzelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-velmari-biz.pages.dev",
+      "domain": "sp5ct12-kormavo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-dulzari-biz.pages.dev",
+      "domain": "cigzb-15x-oa6f-con7l-28-09-2026-hh.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-luzkaro-biz.pages.dev",
+      "domain": "sp5ct12-durvuni-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-lermaku-biz.pages.dev",
+      "domain": "lbl01-8hb-warq-hyvnk-28-09-2026-hh.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "5d54u-u9j-nux8-tr88t-13-11-2026-aa.pages.dev",
+      "domain": "sp5ct12-varkavo-biz-cw9.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "l9jxh-we1-zpba-j5z42-13-11-2026-aa.pages.dev",
+      "domain": "sp5ct12-lomkelo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-zurmelo-biz.pages.dev",
+      "domain": "euo1h-mwgg2-jf6m-vbx14-292l44.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-kavzelo-biz.pages.dev",
+      "domain": "sp5ct12-zavkori-biz-65g.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-merkulo-biz.pages.dev",
+      "domain": "sp5ct12-murvazo-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "u7nwy-w8t-9z4h-qeosj-13-11-2026-aa.pages.dev",
+      "domain": "sp1ct10-hunlek-biz-ravzo-qemti.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-kazvani-biz.pages.dev",
+      "domain": "sp5ct12-malkuni-biz-b1f.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-vemrako-biz.pages.dev",
+      "domain": "sp5ct12-lomvori-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-mulkelo-biz.pages.dev",
+      "domain": "61ik-t3fxm-demb3-187o-bkck.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "tnmgm-f58-bi0v-yzerc-15-11-2026-aa.pages.dev",
+      "domain": "owgx5-5er-t57h-5vg4y-23-11-2026-aa.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-lorkavo-biz.pages.dev",
+      "domain": "sp5ct12-mavkori-biz-a67.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "kh76q-30w-iuhf-aln1j-08-10-2026-aa.pages.dev",
+      "domain": "sp5ct12-ravlavi-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-rumvelo-biz.pages.dev",
+      "domain": "sp1ct10-bunlek-biz-zavqo-nemri.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "lyaps-w8b-pbcz-zm7nw-13-11-2026-aa.pages.dev",
+      "domain": "sp5ct12-zulvani-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp1ct10-ravro-biz-zunvi-kelma.pages.dev",
+      "domain": "sp5ct12-kazmelo-biz-752.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-delmavo-biz.pages.dev",
+      "domain": "jb41a-4wc-6cl2-jzsy6-28-09-2026-hh.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-dormavo-biz.pages.dev",
+      "domain": "lqd9y-paa-omfm-ffwc6-22-11-2026-aa.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "0luza-8ck-1x72-q8mlx-27-09-2026-hh.pages.dev",
+      "domain": "felvazi-mpt-qarzelo-r9x3me87.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp5ct12-zarkelo-biz.pages.dev",
+      "domain": "sp5ct12-ravkeli-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp1ct10-derval-biz-zumko-qerla.pages.dev",
+      "domain": "sp1ct10-gelrek-biz-vumri-kento.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "b88bh-8gp-jugh-xwupn-13-11-2026-aa.pages.dev",
+      "domain": "sp1ct10-kunval-biz-zorqo-melti.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "sp1ct10-zemra-biz-vulko-norti.pages.dev",
+      "domain": "sp5ct12-ravzumi-biz-ebr.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "rdxn0-hcq-9yz1-yoscw-08-10-2026-aa.pages.dev",
+      "domain": "sp5ct12-morzavi-biz.pages.dev",
       "label": "OpenPhish reported domain",
       "source": "openphish",
       "trend_id": "openphish-feed"
     },
     {
-      "domain": "vr90q-2wu-6k6d-xlcs4-13-11-2026-aa.pages.dev",
-      "label": "OpenPhish reported domain",
-      "source": "openphish",
-      "trend_id": "openphish-feed"
+      "domain": "paypal-4389id.icu",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
     },
     {
-      "domain": "sp5ct12-rumkavo-biz-7ij.pages.dev",
-      "label": "OpenPhish reported domain",
-      "source": "openphish",
-      "trend_id": "openphish-feed"
+      "domain": "p1rkcd.icu",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
     },
     {
-      "domain": "6ky11-qsm-iohe-4ubti-13-11-2026-aa.pages.dev",
-      "label": "OpenPhish reported domain",
-      "source": "openphish",
-      "trend_id": "openphish-feed"
+      "domain": "o4rypm.one",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
     },
     {
-      "domain": "o55to-xyo-36c5-kfpu6-13-11-2026-aa.pages.dev",
-      "label": "OpenPhish reported domain",
-      "source": "openphish",
-      "trend_id": "openphish-feed"
+      "domain": "dosttawka.lat",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
     },
     {
-      "domain": "gtm9o-z8s-kivp-825y2-13-11-2026-aa.pages.dev",
-      "label": "OpenPhish reported domain",
-      "source": "openphish",
-      "trend_id": "openphish-feed"
+      "domain": "postanotariatosso.oa.r.appspot.com",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
     },
     {
-      "domain": "xrj4t-zxl-mbjg-pg5lu-15-11-2026-aa.pages.dev",
-      "label": "OpenPhish reported domain",
-      "source": "openphish",
-      "trend_id": "openphish-feed"
+      "domain": "it-modulo.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
     },
     {
-      "domain": "ueuik-qwz-key8-vjce5-27-09-2026-hh.pages.dev",
-      "label": "OpenPhish reported domain",
-      "source": "openphish",
-      "trend_id": "openphish-feed"
+      "domain": "maj-informations-espaceclient-bourso.bolt.host",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
     },
     {
-      "domain": "5klec-mcw-vir7-ntlit-13-11-2026-aa.pages.dev",
-      "label": "OpenPhish reported domain",
-      "source": "openphish",
-      "trend_id": "openphish-feed"
+      "domain": "maxis-ki.biz.id",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
     },
     {
-      "domain": "sp5ct12-kavmero-biz.pages.dev",
-      "label": "OpenPhish reported domain",
-      "source": "openphish",
-      "trend_id": "openphish-feed"
+      "domain": "olxpagamentos.vercel.app",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.sendunginfo.shop",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "grandysabroad.com",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegrolokalnie.pl-10690337.icu",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "that2guitarguy.com",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "dt87658.com",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "official-access-token-website.vercel.app",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.38128y9349182.qpon",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-axn.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-avn.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "prime-assistance.com",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-acn.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-azn.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "kontabontang1794263724204.0480074.misitiohostgator.com",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "freefireoffers.vercel.app",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "starteled.iceiy.com",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "blank-webpage-4psmw8.publish.render.ai",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "com-maxis.my.id",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "com-maxis.web.id",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "maxis-top.my.id",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "maxis-top.web.id",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "top-maxis.my.id",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "maxis-one.my.id",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "maxis-id.web.id",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "maxis-id.my.id",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "id-maxis.web.id",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "maxis-ai.my.id",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "g3c7m2k.pics",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "d4w7k3m.pics",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "b7n4w1v.pics",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "tr.ee",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "tinyurl.com",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-cdn.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.0523988231-2.beer",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-hw.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-hx.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-hz.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-hv.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-hu.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-ht.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-hs.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-hr.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-hn.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-hm.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-hl.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-hg.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-hb.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-ha.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "brt-ops.eu.cc",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "prime-factu-342.com",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegrolokalnie.postoffer2.top",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.stor9ew129121.buzz",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.smar9210219812.click",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.smar012912-30.click",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.91201201294.help",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.opte2300129.buzz",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.0r92g-0392.beer",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "creditos-bancoamazonas.vercel.app",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "ooxgbzdbnscjg.kzl1.com",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.weklk1289190201.homes",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegrolokalnie.oferta-4902.sbs",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.postoffer2.top",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.smart-97482.cfd",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegrolokalnie.smart-97482.cfd",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.oferta-4902.sbs",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegrolokalnie.pl-oferta-9312-39123-342132-2312.sbs",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "olx.letnie-okazj30953332.cfd",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegrolokalnie.pl-oferta43534.sbs",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegrolokalnie.nr-32s93n422.click",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegrolokalnie.pl-oferta572838.sbs",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "485pzh.store",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "bncenlinea.vercel.app",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.pl-oferta-3283-8415-3821.sbs",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.pl-oferta802389426.sbs",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.autoryzacja-web58.top",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.pl-oferta-9312-39123-342132-2312.sbs",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.postoffers0.cyou",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegro.irp3192-g40.help",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegrolokalnie.aukcja-73114667.cfd",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegrolokalnie.pl-23847a7.sbs",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
     },
     {
       "domain": "galicia-online.vercel.app",
-      "label": "OpenPhish reported domain",
-      "source": "openphish",
-      "trend_id": "openphish-feed"
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
     },
     {
-      "domain": "0365kk.com",
-      "label": "OpenPhish reported domain",
-      "source": "openphish",
-      "trend_id": "openphish-feed"
+      "domain": "allegro.offer0925015.shop",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
     },
     {
-      "domain": "post.shop343070.ch",
-      "label": "OpenPhish reported domain",
-      "source": "openphish",
-      "trend_id": "openphish-feed"
+      "domain": "allegrolokalnie.27593759030.cfd",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegrolokalnie.aukcja-73819465.cfd",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "pl-me-paycore.one",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "allegrolokalnie.oferta6831.cfd",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "vjsuawi.co",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
+    },
+    {
+      "domain": "videoleadsmachine.com",
+      "label": "PhishTank verified domain",
+      "source": "phishtank",
+      "trend_id": "phishtank-feed"
     },
     {
       "domain": "xmajsiw.wtf",
@@ -1369,12 +1945,6 @@
       "trend_id": "phishtank-feed"
     },
     {
-      "domain": "tinyurl.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
       "domain": "allegrolokalnie.oferta-9532.sbs",
       "label": "PhishTank verified domain",
       "source": "phishtank",
@@ -1388,12 +1958,6 @@
     },
     {
       "domain": "allegro.oferta-4826.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.pl-oferta-9312-39123-342132-2312.sbs",
       "label": "PhishTank verified domain",
       "source": "phishtank",
       "trend_id": "phishtank-feed"
@@ -1645,12 +2209,6 @@
       "trend_id": "phishtank-feed"
     },
     {
-      "domain": "prime-assistance.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
       "domain": "allegrolokalnie.oferta28qpey2749xvxbw395qeux.sbs",
       "label": "PhishTank verified domain",
       "source": "phishtank",
@@ -1723,12 +2281,6 @@
       "trend_id": "phishtank-feed"
     },
     {
-      "domain": "allegrolokalnie.oferta-9544.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
       "domain": "allegro.oferta-9544.sbs",
       "label": "PhishTank verified domain",
       "source": "phishtank",
@@ -1754,12 +2306,6 @@
     },
     {
       "domain": "allegro.reservationpoland-pl.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.049lfm2s8rezerwacja.top",
       "label": "PhishTank verified domain",
       "source": "phishtank",
       "trend_id": "phishtank-feed"
@@ -1796,12 +2342,6 @@
     },
     {
       "domain": "allegrolokalnie.049lfm2s8rezerwacja.top",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.pl2059.sbs",
       "label": "PhishTank verified domain",
       "source": "phishtank",
       "trend_id": "phishtank-feed"
@@ -1873,12 +2413,6 @@
       "trend_id": "phishtank-feed"
     },
     {
-      "domain": "allegrolokalnie.oferta2568902.top",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
       "domain": "allegrolokalnie.aukcja-78451274.cfd",
       "label": "PhishTank verified domain",
       "source": "phishtank",
@@ -1892,12 +2426,6 @@
     },
     {
       "domain": "allegrolokalnie.aukcja-74638521.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.pl-oferta9019630.icu",
       "label": "PhishTank verified domain",
       "source": "phishtank",
       "trend_id": "phishtank-feed"
@@ -1963,538 +2491,10 @@
       "trend_id": "phishtank-feed"
     },
     {
-      "domain": "ftxzkr.cyou",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.6zq29sv30sj6vz12va7.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.6zq29sv30sj6vz12va7.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "olx.bddbdb.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "folio-registrofmi.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "findmyiforgot-fmi.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "ww-lciuodcom.shop",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "lost-appleld-lnfo.live",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "applerecoverylogin.click",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "applerecoverylogin.ink",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "find-cloudb-us.help",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "find-device-phone.live",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "confrealizaopr.iceiy.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "instagrarn.hostedbyfps.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "folio-registro.top",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "mebelsam.net",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "df5e3ed6.shubao5.net",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.poland321.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.poland321.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.pl-oferta90230982390.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.pl3342sdd.cyou",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.bddbdb.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "49db82be.mo25.net",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "clients-cdiscount.cdiscount-portail.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.oferta18273819273123512.shop",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "resiliation.cdiscount-portail.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "order-cdiscount.cdiscount-portail.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "d601f72e.livelytimes.net",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "shandongqiyun.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "alittlesomethingsweetbakery.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "0f3c719c.8-digital.net",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "registre-eu.org",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.pl-oferta90230982390.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "qr-2dcode.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.bkupteraz.shop",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "albumpipe.xyz",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "olx.allegrolokalnie.top",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.allegrolokalnie.top",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.allegrolokalnie.top",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "sucrsalpsnsvrl.netlify.app",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "sg5513.craftum.io",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "myxmaiill.square.site",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "dfghjcvbnm.weebly.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "fold-gaz.lp-engenharia.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "mvm-next.ellectrical.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "dienstleistung.phototan-commerz.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "serasa-score.vercel.app",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "fudgealcove.live",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "viaverde-portagenspt.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "brightsolutionstaffing.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "studyineuropes.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.pp-inpost.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.oferta-3192.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.pl-oferta756121.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.dk-oferta9157.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.oferta-3192.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "marilia-boticario.vercel.app",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.oe63rtaa.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "olx.ospwpw.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.ospwpw.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.oe63rtaa.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "olx.oe63rtaa.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.dk-oferta9157.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "jagex.runescape.com-gamevote-assisted-238398720-140645748.party",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.0689495890.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "tu.portalbac.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.aukcja-74352981.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.oplata9120378523.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.oplata9120378523.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.oferta-232131232132135315131221.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.pl-34543.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.099kkjhyy.buzz",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.pl-567f786.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "infoelec-service.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.oferta-9511.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.rezerwacja175798.click",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.879512.top",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.oferta-9511.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.pl0194.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "votre-suvi-eprime.com",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.rezerwacja175798.click",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegro.pl-567f786.sbs",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "attente-livraisondomicile.bolt.host",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "formulario-digital-abfm-2026.cr-web.workers.dev",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "allegrolokalnie.oferta5225255.cfd",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "documentation-doctolib.bolt.host",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "acesso.chatpj-juridico.digital",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "acesso.especialista-juridico.digital",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
-    },
-    {
-      "domain": "bradesco.central-acessocorporativo.digital",
-      "label": "PhishTank verified domain",
-      "source": "phishtank",
-      "trend_id": "phishtank-feed"
+      "domain": "supplemental-steps-cf49.abubakari-kalinyi23.workers.dev",
+      "label": "OpenPhish reported domain",
+      "source": "openphish",
+      "trend_id": "openphish-feed"
     }
   ]
 }
