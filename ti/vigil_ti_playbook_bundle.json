@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "bundle_id": "2026-11-30",
-  "published_at": "2026-11-30T12:00:00Z",
+  "bundle_id": "2026-12-07",
+  "published_at": "2026-12-07T12:00:00Z",
   "playbooks": {
     "travel": {
       "context_cues": [
@@ -32,7 +32,11 @@
         "etias",
         "travel authorization",
         "european entry requirements",
-        "visa exempt"
+        "visa exempt",
+        "travel to europe",
+        "vacation package",
+        "flight booking",
+        "hotel reservation"
       ],
       "hits": [
         {
@@ -119,6 +123,14 @@
             "travel authorization"
           ],
           "high_confidence": true
+        },
+        {
+          "label": "cryptocurrency investment travel lure",
+          "all": [
+            "cryptocurrency",
+            "travel to europe"
+          ],
+          "high_confidence": true
         }
       ],
       "gemini_snippet": "[TRAVEL_OTA] Recent traveler-targeted scripts: airline 'cancelled flight' rebooking-fee texts, fake airline refunds pushed to gift cards, timeshare-exit upfront fees, and travel-insurance claim 'processing fees'. Treat upfront fees, gift-card/wire refunds, and off-official-channel airline/booking support as high risk; tell the user to verify via the airline app or the number on their ticket."
@@ -166,7 +178,12 @@
         "online shopping",
         "small business",
         "search results",
-        "order shipped"
+        "order shipped",
+        "home warranty",
+        "final notice",
+        "mortgage company",
+        "utility company",
+        "sweepstakes"
       ],
       "hits": [
         {
@@ -303,6 +320,30 @@
             "search scams"
           ],
           "high_confidence": false
+        },
+        {
+          "label": "unsolicited home warranty final notice",
+          "all": [
+            "home warranty",
+            "final notice"
+          ],
+          "high_confidence": true
+        },
+        {
+          "label": "urgent home warranty coverage mandate",
+          "all": [
+            "home warranty",
+            "immediate response required"
+          ],
+          "high_confidence": true
+        },
+        {
+          "label": "advance fee inheritance scam",
+          "all": [
+            "inheritance",
+            "pay to get"
+          ],
+          "high_confidence": true
         }
       ],
       "gemini_snippet": "Watch for marketplace overpay / fake shipping-label refunds and off-platform Zelle deposits before pickup. Also: Google Business review extortion — fake negative reviews then pay-to-remove / \"hidden reviews\" threats from unsolicited digital marketers. Never pay; report reviews as fake/spam in Google."
@@ -330,7 +371,9 @@
         "monthly rent",
         "rental home",
         "hidden fees",
-        "lease agreement"
+        "lease agreement",
+        "rental listing",
+        "tour deposit"
       ],
       "hits": [
         {
@@ -441,7 +484,11 @@
         "parcel mule",
         "job offer",
         "cryptocurrency related scam",
-        "hiring"
+        "hiring",
+        "fake job offer",
+        "recruiter outreach",
+        "employment task",
+        "cryptocurrency compensation"
       ],
       "hits": [
         {
@@ -608,6 +655,14 @@
             "fake job offers"
           ],
           "high_confidence": true
+        },
+        {
+          "label": "cryptocurrency scheme involving fake job offers",
+          "all": [
+            "cryptocurrency",
+            "fake job offers"
+          ],
+          "high_confidence": true
         }
       ],
       "gemini_snippet": "[JOB_OTA] Watch for task/commission apps that require a deposit or 'recharge' to withdraw, recruiters moving to WhatsApp/Telegram, and any upfront fee for training, equipment, or a background check. Real jobs never charge to get hired."
@@ -665,7 +720,10 @@
         "computer virus",
         "pop-up screen",
         "support staffer",
-        "safe account"
+        "safe account",
+        "virus detected",
+        "security pop up",
+        "call support"
       ],
       "hits": [
         {
@@ -940,7 +998,10 @@
         "crypto investment",
         "crypto kiosk",
         "fabulous returns",
-        "investment manager"
+        "investment manager",
+        "cryptocurrency",
+        "investment platform",
+        "guaranteed returns"
       ],
       "hits": [
         {
@@ -1241,6 +1302,38 @@
             "pay high fees"
           ],
           "high_confidence": true
+        },
+        {
+          "label": "phony investment manager crypto lure",
+          "all": [
+            "investment manager",
+            "buy cryptocurrency"
+          ],
+          "high_confidence": true
+        },
+        {
+          "label": "bogus investment platform withdrawal fee trap",
+          "all": [
+            "investment website",
+            "pay high fees"
+          ],
+          "high_confidence": true
+        },
+        {
+          "label": "crypto kiosk payment demand",
+          "all": [
+            "crypto kiosks",
+            "pay them in cryptocurrency"
+          ],
+          "high_confidence": true
+        },
+        {
+          "label": "celebrity impersonation crypto investment",
+          "all": [
+            "impersonate celebrities",
+            "cryptocurrency investment"
+          ],
+          "high_confidence": true
         }
       ],
       "gemini_snippet": "[INVEST_OTA] Pig-butchering pattern (Operation Shamrock lifecycle): relationship grooming → fake trading dashboard → small 'profits' → pay tax/fee/upgrade or 'account frozen' hold to withdraw; pressure to liquidate retirement. Paying to withdraw/unfreeze is always a scam. Also flag upfront 'crypto recovery' fees. [AARP] Gold-bar twist: hacked-account story → liquidate → buy gold/silver → courier picks up for 'safekeeping'. No agency asks for gold bars."
@@ -1269,7 +1362,12 @@
         "shipping label",
         "shipping qr code",
         "phone delivery",
-        "mobile provider"
+        "mobile provider",
+        "package tracking",
+        "delivery fee",
+        "customs charge",
+        "shipment held",
+        "postal notification"
       ],
       "hits": [
         {
@@ -1411,7 +1509,11 @@
         "management would shut down",
         "relationship",
         "meet online",
-        "crypto romance"
+        "crypto romance",
+        "online relationship",
+        "promises of romance",
+        "romantic partner",
+        "crypto pitch"
       ],
       "hits": [
         {
@@ -1617,6 +1719,14 @@
             "investment schemes"
           ],
           "high_confidence": true
+        },
+        {
+          "label": "romance lure crypto investment scam",
+          "all": [
+            "promises of romance",
+            "investment schemes"
+          ],
+          "high_confidence": true
         }
       ],
       "gemini_snippet": "[ROMANCE_OTA] Love-bombing OR slow trust-building then money/gift-card/crypto asks; WhatsApp/Telegram pivots; overseas emergency or 'jailed abroad' attorney scripts; romance→crypto pig-butchering; and in-person / live-in partners who offer to manage retirement, self-managed funds, or 'invest for you' (meeting IRL does not verify identity). Never send money or hand retirement control to a romantic contact on their say-so; treat paid recovery offers as a second-scam risk."
@@ -1674,7 +1784,10 @@
         "department of veterans affairs",
         "va benefits",
         "disability ratings",
-        "ftc imposter"
+        "ftc imposter",
+        "court citation",
+        "arrest warrant",
+        "federal agency"
       ],
       "hits": [
         {
@@ -1939,6 +2052,14 @@
             "dont tell anyone"
           ],
           "high_confidence": true
+        },
+        {
+          "label": "missed jury duty legal citation threat",
+          "all": [
+            "missing jury duty",
+            "demand money"
+          ],
+          "high_confidence": true
         }
       ],
       "gemini_snippet": "[GOV_OTA] IRS/SSA plus 'digital arrest' / international warrant scripts: Interpol/Europol/consulate impersonators isolate victims ('house arrest', secrecy), push Bitcoin/crypto ATM payments or transfers to a 'safe'/'verification' account, and claim bank staff are compromised. Real agencies never demand gift cards, crypto, or ATM cash-ins. Also flag US credit-card digital-arrest imports: Amex/Wells Fargo 'fraud' calls that accuse a shame crime, warm-transfer to fake FBI/police, then Webex check-ins and orders not to enter a real station. Hang up; call the number on the card; tell someone — real digital arrest does not exist. [AARP] Also flag DMV/toll/traffic/parking smishing (pay link/QR/court hearing) and Medicare flex-card cold offers that ask for Medicare/SSN/bank data. Agencies do not text payment links; Medicare does not cold-issue flex cards."
@@ -1960,7 +2081,11 @@
         "charity",
         "donation",
         "donate money",
-        "holiday season"
+        "holiday season",
+        "holiday donation",
+        "charity campaign",
+        "relief donation",
+        "generous donors"
       ],
       "hits": [
         {
@@ -2016,6 +2141,14 @@
         },
         {
           "label": "giving tuesday donation lure",
+          "all": [
+            "giving tuesday",
+            "donate money"
+          ],
+          "high_confidence": false
+        },
+        {
+          "label": "giving tuesday donation scam",
           "all": [
             "giving tuesday",
             "donate money"
