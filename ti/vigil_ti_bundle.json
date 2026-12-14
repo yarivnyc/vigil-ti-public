@@ -1,22 +1,23 @@
 {
   "schema_version": 1,
-  "bundle_id": "2026-12-07",
-  "published_at": "2026-12-07T12:00:00Z",
+  "bundle_id": "2026-12-14",
+  "published_at": "2026-12-14T12:00:00Z",
   "bulletins": [
     {
-      "id": "ftc-fake-home-warranty-2026-12",
-      "title": "Deceptive Home Warranty Notices and Demands",
-      "summary": "Scammers send urgent mailings and follow-up communications claiming to be affiliated with mortgage or utility companies. They use alarming headers like 'final notice' and falsely claim that homeowners are legally required to purchase warranty coverage.",
-      "severity": "medium",
-      "source_name": "FTC",
-      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/12/home-warranty-letter-may-not-be-what-it-seems",
+      "id": "aarp-fake-bank-fraud-alert-courier-2026-12",
+      "title": "Bank Impersonation Texts Leading to Urgent Follow-Up Calls and Courier Pickups",
+      "summary": "Scammers send urgent text alerts claiming your bank account has been locked or asking you to verify a large purchase. Targets who reply receive immediate phone calls from fake fraud departments pressuring them to move funds to safe accounts or hand cash to a dispatched courier.",
+      "severity": "high",
+      "source_name": "AARP Fraud Watch",
+      "source_url": "https://www.aarp.org/money/scams-fraud/bank-impersonation-fake-text-messages-emails-calls/",
       "phrases": [
-        "final notice",
-        "immediate response required",
-        "about a home warranty",
-        "from your mortgage or utility company",
-        "required to have this coverage",
-        "home warranty letter"
+        "account had been locked due to unusual activity",
+        "click a link to verify the transaction",
+        "fraudulent activity on your account",
+        "transfer their funds for safekeeping",
+        "send a courier to your home",
+        "verify large purchases charged to your account",
+        "immediate follow-up call from the bank"
       ],
       "typologies": [
         "financial_impersonation",
@@ -24,80 +25,72 @@
       ]
     },
     {
-      "id": "aarp-crypto-investment-manager-2026-12",
-      "title": "Phony Crypto Investment Managers and Platform Traps",
-      "summary": "Fraudsters contact targets unsolicited claiming to be investment managers who can guarantee high returns through cryptocurrency. Once victims transfer money, they are locked out of withdrawals unless they pay exorbitant fees or deposit additional crypto at kiosks.",
-      "severity": "high",
-      "source_name": "AARP Fraud Watch",
-      "source_url": "https://www.aarp.org/money/scams-fraud/cryptocurrency/",
+      "id": "ftc-seasonal-job-scams-2026-12",
+      "title": "Holiday Job Postings and Seasonal Hiring Scams",
+      "summary": "Scammers post deceptive temporary and seasonal job listings on recruitment websites and social platforms to exploit job seekers. The schemes often request personal details or upfront payments under the guise of application processing and onboarding fees.",
+      "severity": "medium",
+      "source_name": "FTC",
+      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/12/looking-seasonal-work-steer-clear-job-scams",
       "phrases": [
-        "grow your money but only if you buy cryptocurrency",
-        "claiming to be an investment manager",
-        "first need to pay high fees",
-        "make a killing on a cryptocurrency investment",
-        "pressure you to pay them in cryptocurrency",
-        "crypto related romance scams"
+        "looking for seasonal work",
+        "steer clear of job scams",
+        "opportunities for seasonal work",
+        "temporary work postings",
+        "spot and avoid job scams"
       ],
       "typologies": [
-        "investment",
-        "romance"
+        "job",
+        "social_engineering"
       ]
     },
     {
-      "id": "csa-whatsapp-malicious-files-2026-12",
-      "title": "Malicious Attachment Distribution via Hijacked WhatsApp Accounts",
-      "summary": "Attackers leverage compromised WhatsApp accounts to send malicious executable and archive files disguised as routine business documents to contacts. Victims who open the files risk device compromise, identity theft, and unauthorized online banking transactions.",
+      "id": "ncsc-uk-sim-swap-fraud-2026-12",
+      "title": "SIM Swap Attacks Hijacking Phone Numbers to Intercept 2FA Codes",
+      "summary": "Criminals trick mobile carriers into porting consumer phone numbers to attacker-controlled SIM cards. Once redirected, attackers intercept incoming two-factor authentication codes and calls to compromise financial and online accounts.",
       "severity": "high",
-      "source_name": "CSA Singapore",
-      "source_url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-013/",
+      "source_name": "NCSC UK",
+      "source_url": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
       "phrases": [
-        "distributed through compromised WhatsApp accounts",
-        "unexpected files received through WhatsApp",
-        "disguised as legitimate business documents",
-        "verify with the sender",
-        "alternative trusted communication channel",
-        "unauthorised banking transactions"
+        "sim swap fraud",
+        "how criminals use phone numbers",
+        "access your online accounts",
+        "warning signs to watch for",
+        "protect your phone number"
       ],
       "typologies": [
+        "financial_impersonation",
         "social_engineering"
       ]
     }
   ],
   "keyword_delta": {
     "add_phrases": [
-      "final notice",
-      "immediate response required",
-      "required to have this coverage",
-      "claiming to be an investment manager",
-      "first need to pay high fees",
-      "make a killing on a cryptocurrency investment",
-      "pressure you to pay them in cryptocurrency",
-      "unexpected files received through WhatsApp",
-      "disguised as legitimate business documents"
+      "account had been locked due to unusual activity",
+      "fraudulent activity on your account",
+      "transfer their funds for safekeeping",
+      "send a courier to your home",
+      "verify large purchases charged to your account",
+      "sim swap fraud",
+      "steer clear of job scams"
     ],
     "add_compounds": [
       {
-        "label": "warranty final notice pressure",
+        "label": "fake bank courier dispatch lure",
         "all": [
-          "warranty",
-          "immediate response"
+          "courier",
+          "safekeeping",
+          "account"
         ]
       },
       {
-        "label": "crypto manager lure",
+        "label": "unusual activity transaction alert lure",
         "all": [
-          "cryptocurrency",
-          "investment manager"
-        ]
-      },
-      {
-        "label": "messaging document trap",
-        "all": [
-          "WhatsApp",
-          "business documents"
+          "unusual",
+          "activity",
+          "verify"
         ]
       }
     ]
   },
-  "gemini_context_snippet": "Watch for home warranty renewal mailers demanding immediate response under false pretenses of mortgage affiliation. Be alert to unsolicited investment managers pitching cryptocurrency returns that require upfront fee payments, as well as weaponized WhatsApp document attachments sent from compromised contact accounts."
+  "gemini_context_snippet": "Active consumer phone and SMS threats this week feature bank impersonation texts warning of locked accounts or unauthorized charges, followed by rapid phone calls demanding fund transfers or home courier pickups. Watch also for holiday seasonal job lures and SIM swap attacks aimed at intercepting one-time verification codes."
 }

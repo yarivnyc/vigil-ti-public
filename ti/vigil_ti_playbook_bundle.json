@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "bundle_id": "2026-12-07",
-  "published_at": "2026-12-07T12:00:00Z",
+  "bundle_id": "2026-12-14",
+  "published_at": "2026-12-14T12:00:00Z",
   "playbooks": {
     "travel": {
       "context_cues": [
@@ -36,7 +36,8 @@
         "travel to europe",
         "vacation package",
         "flight booking",
-        "hotel reservation"
+        "hotel reservation",
+        "trip abroad"
       ],
       "hits": [
         {
@@ -131,6 +132,14 @@
             "travel to europe"
           ],
           "high_confidence": true
+        },
+        {
+          "label": "cryptocurrency scheme involving travel to europe",
+          "all": [
+            "cryptocurrency",
+            "travel to europe"
+          ],
+          "high_confidence": true
         }
       ],
       "gemini_snippet": "[TRAVEL_OTA] Recent traveler-targeted scripts: airline 'cancelled flight' rebooking-fee texts, fake airline refunds pushed to gift cards, timeshare-exit upfront fees, and travel-insurance claim 'processing fees'. Treat upfront fees, gift-card/wire refunds, and off-official-channel airline/booking support as high risk; tell the user to verify via the airline app or the number on their ticket."
@@ -183,7 +192,8 @@
         "final notice",
         "mortgage company",
         "utility company",
-        "sweepstakes"
+        "sweepstakes",
+        "order checkout"
       ],
       "hits": [
         {
@@ -488,7 +498,10 @@
         "fake job offer",
         "recruiter outreach",
         "employment task",
-        "cryptocurrency compensation"
+        "cryptocurrency compensation",
+        "seasonal work",
+        "temporary work",
+        "job postings"
       ],
       "hits": [
         {
@@ -658,6 +671,22 @@
         },
         {
           "label": "cryptocurrency scheme involving fake job offers",
+          "all": [
+            "cryptocurrency",
+            "fake job offers"
+          ],
+          "high_confidence": true
+        },
+        {
+          "label": "seasonal holiday work job scam",
+          "all": [
+            "seasonal work",
+            "temporary work"
+          ],
+          "high_confidence": true
+        },
+        {
+          "label": "cryptocurrency fake job offer scam",
           "all": [
             "cryptocurrency",
             "fake job offers"
@@ -1001,7 +1030,8 @@
         "investment manager",
         "cryptocurrency",
         "investment platform",
-        "guaranteed returns"
+        "guaranteed returns",
+        "crypto kiosks"
       ],
       "hits": [
         {
@@ -1513,7 +1543,10 @@
         "online relationship",
         "promises of romance",
         "romantic partner",
-        "crypto pitch"
+        "crypto pitch",
+        "sweetheart",
+        "investment scheme",
+        "crypto advice"
       ],
       "hits": [
         {
@@ -1724,6 +1757,14 @@
           "label": "romance lure crypto investment scam",
           "all": [
             "promises of romance",
+            "investment schemes"
+          ],
+          "high_confidence": true
+        },
+        {
+          "label": "crypto romance investment scheme lure",
+          "all": [
+            "romance",
             "investment schemes"
           ],
           "high_confidence": true
@@ -2085,7 +2126,8 @@
         "holiday donation",
         "charity campaign",
         "relief donation",
-        "generous donors"
+        "generous donors",
+        "charity support"
       ],
       "hits": [
         {
@@ -2152,6 +2194,14 @@
           "all": [
             "giving tuesday",
             "donate money"
+          ],
+          "high_confidence": false
+        },
+        {
+          "label": "giving tuesday charity scam",
+          "all": [
+            "giving tuesday",
+            "donate"
           ],
           "high_confidence": false
         }
