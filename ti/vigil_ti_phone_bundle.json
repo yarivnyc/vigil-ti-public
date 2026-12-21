@@ -1,407 +1,8 @@
 {
   "schema_version": 1,
-  "bundle_id": "2026-12-14",
-  "published_at": "2026-12-14T12:00:00Z",
+  "bundle_id": "2026-12-21",
+  "published_at": "2026-12-21T15:10:06Z",
   "phone_entries": [
-    {
-      "e164": "18442069035",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-calls-pretending-to-be-government-busine",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Calls pretending to be government, businesses…; unverified consumer reports)."
-    },
-    {
-      "e164": "18444861944",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "8 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18445151077",
-      "label": "Possible scam · Vigil",
-      "source": "fcc_cgb",
-      "trend_id": "fcc-cgb-advertiser",
-      "note": "32 FCC Unwanted Calls reports in window (advertiser; unverified consumer reports)."
-    },
-    {
-      "e164": "18445151726",
-      "label": "Possible scam · Vigil",
-      "source": "fcc_cgb",
-      "trend_id": "fcc-cgb-advertiser",
-      "note": "39 FCC Unwanted Calls reports in window (advertiser; unverified consumer reports)."
-    },
-    {
-      "e164": "18447360171",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18448141107",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-calls-pretending-to-be-government-busine",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Calls pretending to be government, businesses…; unverified consumer reports)."
-    },
-    {
-      "e164": "18448141761",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-other",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
-    },
-    {
-      "e164": "18448801110",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-other",
-      "note": "8 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
-    },
-    {
-      "e164": "18553721731",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-calls-pretending-to-be-government-busine",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Calls pretending to be government, businesses…; unverified consumer reports)."
-    },
-    {
-      "e164": "18553761476",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18554230250",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18554230318",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18554230373",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18555802692",
-      "label": "Possible scam · Vigil",
-      "source": "fcc_cgb",
-      "trend_id": "fcc-cgb-advertiser",
-      "note": "37 FCC Unwanted Calls reports in window (advertiser; unverified consumer reports)."
-    },
-    {
-      "e164": "18556160396",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-other",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
-    },
-    {
-      "e164": "18557600686",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-other",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
-    },
-    {
-      "e164": "18559942061",
-      "label": "Possible scam · Vigil",
-      "source": "fcc_cgb",
-      "trend_id": "fcc-cgb-advertiser",
-      "note": "52 FCC Unwanted Calls reports in window (advertiser; unverified consumer reports)."
-    },
-    {
-      "e164": "18635570424",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-other",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
-    },
-    {
-      "e164": "18662631149",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18662631333",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18662861231",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "6 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18663232506",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-other",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
-    },
-    {
-      "e164": "18663983225",
-      "label": "Possible scam · Vigil",
-      "source": "fcc_cgb",
-      "trend_id": "fcc-cgb-advertiser",
-      "note": "33 FCC Unwanted Calls reports in window (advertiser; unverified consumer reports)."
-    },
-    {
-      "e164": "18664910372",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "7 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18666661024",
-      "label": "Possible scam · Vigil",
-      "source": "fcc_cgb",
-      "trend_id": "fcc-cgb-advertiser",
-      "note": "35 FCC Unwanted Calls reports in window (advertiser; unverified consumer reports)."
-    },
-    {
-      "e164": "18666661172",
-      "label": "Possible scam · Vigil",
-      "source": "fcc_cgb",
-      "trend_id": "fcc-cgb-advertiser",
-      "note": "37 FCC Unwanted Calls reports in window (advertiser; unverified consumer reports)."
-    },
-    {
-      "e164": "18667442620",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "6 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18667714819",
-      "label": "Possible scam · Vigil",
-      "source": "fcc_cgb",
-      "trend_id": "fcc-cgb-advertiser",
-      "note": "34 FCC Unwanted Calls reports in window (advertiser; unverified consumer reports)."
-    },
-    {
-      "e164": "18667715988",
-      "label": "Possible scam · Vigil",
-      "source": "fcc_cgb",
-      "trend_id": "fcc-cgb-advertiser",
-      "note": "40 FCC Unwanted Calls reports in window (advertiser; unverified consumer reports)."
-    },
-    {
-      "e164": "18667716458",
-      "label": "Possible scam · Vigil",
-      "source": "fcc_cgb",
-      "trend_id": "fcc-cgb-advertiser",
-      "note": "48 FCC Unwanted Calls reports in window (advertiser; unverified consumer reports)."
-    },
-    {
-      "e164": "18667716581",
-      "label": "Possible scam · Vigil",
-      "source": "fcc_cgb",
-      "trend_id": "fcc-cgb-advertiser",
-      "note": "45 FCC Unwanted Calls reports in window (advertiser; unverified consumer reports)."
-    },
-    {
-      "e164": "18667717077",
-      "label": "Possible scam · Vigil",
-      "source": "fcc_cgb",
-      "trend_id": "fcc-cgb-advertiser",
-      "note": "34 FCC Unwanted Calls reports in window (advertiser; unverified consumer reports)."
-    },
-    {
-      "e164": "18668800432",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-other",
-      "note": "6 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
-    },
-    {
-      "e164": "18668812038",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-calls-pretending-to-be-government-busine",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Calls pretending to be government, businesses…; unverified consumer reports)."
-    },
-    {
-      "e164": "18669231419",
-      "label": "Possible scam · Vigil",
-      "source": "fcc_cgb",
-      "trend_id": "fcc-cgb-advertiser",
-      "note": "71 FCC Unwanted Calls reports in window (advertiser; unverified consumer reports)."
-    },
-    {
-      "e164": "18772974711",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-other",
-      "note": "15 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
-    },
-    {
-      "e164": "18773720946",
-      "label": "Possible scam · Vigil",
-      "source": "fcc_cgb",
-      "trend_id": "fcc-cgb-advertiser",
-      "note": "33 FCC Unwanted Calls reports in window (advertiser; unverified consumer reports)."
-    },
-    {
-      "e164": "18774672790",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18774674987",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-other",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
-    },
-    {
-      "e164": "18774720845",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-calls-pretending-to-be-government-busine",
-      "note": "23 FTC DNC complaints in window (FTC DNC robocall: Calls pretending to be government, businesses…; unverified consumer reports)."
-    },
-    {
-      "e164": "18774850605",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-calls-pretending-to-be-government-busine",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Calls pretending to be government, businesses…; unverified consumer reports)."
-    },
-    {
-      "e164": "18774880371",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18774880526",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-other",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
-    },
-    {
-      "e164": "18774880712",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-other",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
-    },
-    {
-      "e164": "18774880847",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "6 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18774941368",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18774961376",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-other",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
-    },
-    {
-      "e164": "18774961483",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-other",
-      "note": "5 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
-    },
-    {
-      "e164": "18774981801",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "7 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18775141448",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-calls-pretending-to-be-government-busine",
-      "note": "9 FTC DNC complaints in window (FTC DNC robocall: Calls pretending to be government, businesses…; unverified consumer reports)."
-    },
-    {
-      "e164": "18775141719",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-dropped-call-or-no-message",
-      "note": "15 FTC DNC complaints in window (FTC DNC robocall: Dropped call or no message; unverified consumer reports)."
-    },
-    {
-      "e164": "18775415718",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-calls-pretending-to-be-government-busine",
-      "note": "11 FTC DNC complaints in window (unverified consumer reports)."
-    },
-    {
-      "e164": "18775569255",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-calls-pretending-to-be-government-busine",
-      "note": "18 FTC DNC complaints in window (unverified consumer reports)."
-    },
-    {
-      "e164": "18775781675",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-other",
-      "note": "13 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
-    },
-    {
-      "e164": "18775781679",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "16 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18775781682",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "15 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
-    {
-      "e164": "18775781686",
-      "label": "Possible scam · Vigil",
-      "source": "ftc_dnc",
-      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
-      "note": "41 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
-    },
     {
       "e164": "18775781726",
       "label": "Possible scam · Vigil",
@@ -536,11 +137,25 @@
       "note": "7 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
     },
     {
+      "e164": "18775782684",
+      "label": "Possible scam · Vigil",
+      "source": "ftc_dnc",
+      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
+      "note": "17 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
+    },
+    {
       "e164": "18775782694",
       "label": "Possible scam · Vigil",
       "source": "ftc_dnc",
       "trend_id": "ftc-dnc-other",
       "note": "8 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
+    },
+    {
+      "e164": "18775782706",
+      "label": "Possible scam · Vigil",
+      "source": "ftc_dnc",
+      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
+      "note": "7 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
     },
     {
       "e164": "18775782751",
@@ -1040,6 +655,13 @@
       "note": "7 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
     },
     {
+      "e164": "18882530604",
+      "label": "Possible scam · Vigil",
+      "source": "ftc_dnc",
+      "trend_id": "ftc-dnc-calls-pretending-to-be-government-busine",
+      "note": "7 FTC DNC complaints in window (FTC DNC robocall: Calls pretending to be government, businesses…; unverified consumer reports)."
+    },
+    {
       "e164": "18882690263",
       "label": "Possible scam · Vigil",
       "source": "ftc_dnc",
@@ -1143,6 +765,13 @@
       "source": "ftc_dnc",
       "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
       "note": "7 FTC DNC complaints in window (unverified consumer reports)."
+    },
+    {
+      "e164": "18882694794",
+      "label": "Possible scam · Vigil",
+      "source": "ftc_dnc",
+      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
+      "note": "17 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
     },
     {
       "e164": "18882694831",
@@ -1314,6 +943,13 @@
     },
     {
       "e164": "18883104734",
+      "label": "Possible scam · Vigil",
+      "source": "ftc_dnc",
+      "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
+      "note": "7 FTC DNC complaints in window (FTC DNC robocall: Reducing your debt (credit cards, mortgage, s…; unverified consumer reports)."
+    },
+    {
+      "e164": "18883376023",
       "label": "Possible scam · Vigil",
       "source": "ftc_dnc",
       "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
@@ -1646,6 +1282,13 @@
       "note": "10 FTC DNC complaints in window (FTC DNC robocall: Dropped call or no message; unverified consumer reports)."
     },
     {
+      "e164": "19092942809",
+      "label": "Possible scam · Vigil",
+      "source": "ftc_dnc",
+      "trend_id": "ftc-dnc-other",
+      "note": "7 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
+    },
+    {
       "e164": "19173525039",
       "label": "Possible scam · Vigil",
       "source": "ftc_dnc",
@@ -1742,6 +1385,13 @@
       "source": "ftc_dnc",
       "trend_id": "ftc-dnc-reducing-your-debt-credit-cards-mortgage",
       "note": "6 FTC DNC complaints in window (unverified consumer reports)."
+    },
+    {
+      "e164": "19793181485",
+      "label": "Possible scam · Vigil",
+      "source": "ftc_dnc",
+      "trend_id": "ftc-dnc-other",
+      "note": "15 FTC DNC complaints in window (FTC DNC robocall: Other; unverified consumer reports)."
     },
     {
       "e164": "19802625316",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "bundle_id": "2026-12-14",
-  "published_at": "2026-12-14T12:00:00Z",
+  "bundle_id": "2026-12-21",
+  "published_at": "2026-12-21T12:00:00Z",
   "playbooks": {
     "travel": {
       "context_cues": [
@@ -37,7 +37,10 @@
         "vacation package",
         "flight booking",
         "hotel reservation",
-        "trip abroad"
+        "trip abroad",
+        "hostel reservation",
+        "booking details",
+        "hostelworld"
       ],
       "hits": [
         {
@@ -140,6 +143,14 @@
             "travel to europe"
           ],
           "high_confidence": true
+        },
+        {
+          "label": "compromised booking detail whatsapp travel scam",
+          "all": [
+            "hostelworld",
+            "booking details"
+          ],
+          "high_confidence": true
         }
       ],
       "gemini_snippet": "[TRAVEL_OTA] Recent traveler-targeted scripts: airline 'cancelled flight' rebooking-fee texts, fake airline refunds pushed to gift cards, timeshare-exit upfront fees, and travel-insurance claim 'processing fees'. Treat upfront fees, gift-card/wire refunds, and off-official-channel airline/booking support as high risk; tell the user to verify via the airline app or the number on their ticket."
@@ -193,7 +204,10 @@
         "mortgage company",
         "utility company",
         "sweepstakes",
-        "order checkout"
+        "order checkout",
+        "holiday purchases",
+        "social media ad",
+        "scam site"
       ],
       "hits": [
         {
@@ -354,6 +368,14 @@
             "pay to get"
           ],
           "high_confidence": true
+        },
+        {
+          "label": "social media ad holiday shopping scam",
+          "all": [
+            "holiday purchases",
+            "scam site"
+          ],
+          "high_confidence": true
         }
       ],
       "gemini_snippet": "Watch for marketplace overpay / fake shipping-label refunds and off-platform Zelle deposits before pickup. Also: Google Business review extortion — fake negative reviews then pay-to-remove / \"hidden reviews\" threats from unsolicited digital marketers. Never pay; report reviews as fake/spam in Google."
@@ -501,7 +523,9 @@
         "cryptocurrency compensation",
         "seasonal work",
         "temporary work",
-        "job postings"
+        "job postings",
+        "remote gig",
+        "job websites"
       ],
       "hits": [
         {
@@ -690,6 +714,22 @@
           "all": [
             "cryptocurrency",
             "fake job offers"
+          ],
+          "high_confidence": true
+        },
+        {
+          "label": "unsolicited remote gig recruitment offer",
+          "all": [
+            "remote gig",
+            "messenger app"
+          ],
+          "high_confidence": false
+        },
+        {
+          "label": "fictitious devops company recruitment",
+          "all": [
+            "cita lab",
+            "devops"
           ],
           "high_confidence": true
         }
@@ -1828,7 +1868,10 @@
         "ftc imposter",
         "court citation",
         "arrest warrant",
-        "federal agency"
+        "federal agency",
+        "chairman andrew ferguson",
+        "protect your money",
+        "government imposter"
       ],
       "hits": [
         {
@@ -2099,6 +2142,14 @@
           "all": [
             "missing jury duty",
             "demand money"
+          ],
+          "high_confidence": true
+        },
+        {
+          "label": "government imposter shoebox cash mailing scam",
+          "all": [
+            "shoebox",
+            "mail it"
           ],
           "high_confidence": true
         }

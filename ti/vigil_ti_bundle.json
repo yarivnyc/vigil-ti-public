@@ -1,96 +1,100 @@
 {
   "schema_version": 1,
-  "bundle_id": "2026-12-14",
-  "published_at": "2026-12-14T12:00:00Z",
+  "bundle_id": "2026-12-21",
+  "published_at": "2026-12-21T15:10:06Z",
   "bulletins": [
     {
-      "id": "aarp-fake-bank-fraud-alert-courier-2026-12",
-      "title": "Bank Impersonation Texts Leading to Urgent Follow-Up Calls and Courier Pickups",
-      "summary": "Scammers send urgent text alerts claiming your bank account has been locked or asking you to verify a large purchase. Targets who reply receive immediate phone calls from fake fraud departments pressuring them to move funds to safe accounts or hand cash to a dispatched courier.",
+      "id": "ftc-ferguson-shoebox-cash-2026-12",
+      "title": "Government Impersonators Demanding Cash Mailed in Shoeboxes",
+      "summary": "Scammers impersonating FTC officials, including Chairman Andrew Ferguson, contact consumers warning that their assets are at risk. They instruct targets to package physical cash inside a shoebox and mail it under the false promise of protecting their funds.",
+      "severity": "high",
+      "source_name": "FTC",
+      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/12/scammers-are-still-pretending-be-chairman-andrew-ferguson",
+      "phrases": [
+        "put your money in a shoebox",
+        "mail it to him to protect it",
+        "pretending to be chairman andrew ferguson",
+        "protect your money",
+        "government imposter scams",
+        "mail cash to protect it"
+      ],
+      "typologies": [
+        "government",
+        "social_engineering"
+      ]
+    },
+    {
+      "id": "take-five-post-breach-holiday-impersonation-2026-12",
+      "title": "Post-Breach Account Takeover and Impersonation Calls",
+      "summary": "Criminals exploit personal data stolen in recent commercial cyber-attacks to pose as banks or service providers during the holiday season. Callers cite urgent security concerns to manipulate victims into revealing security codes or authorizing fund transfers.",
+      "severity": "high",
+      "source_name": "Take Five UK",
+      "source_url": "https://www.takefive-stopfraud.org.uk/news/stay-safe-from-fraud-this-christmas-take-five-warns-of-fraud-to-watch-out-for-following-cyber-attacks-on-businesses/",
+      "phrases": [
+        "handing over their money or details",
+        "unauthorised access to your accounts",
+        "trick people into handing over money",
+        "personal information stolen in cyber-attacks",
+        "transfer funds to keep them safe",
+        "verify your security details immediately"
+      ],
+      "typologies": [
+        "financial_impersonation",
+        "social_engineering"
+      ]
+    },
+    {
+      "id": "aarp-crypto-investment-kiosk-schemes-2026-12",
+      "title": "Crypto Investment and Kiosk Payment Exploitation",
+      "summary": "Scammers contact victims through fake romance or investment manager pitches, directing them to fraudulent crypto platforms promising unrealistic returns. When targets attempt to withdraw earnings, scammers demand steep fees or instruct them to deposit cash at physical cryptocurrency kiosks.",
       "severity": "high",
       "source_name": "AARP Fraud Watch",
-      "source_url": "https://www.aarp.org/money/scams-fraud/bank-impersonation-fake-text-messages-emails-calls/",
+      "source_url": "https://www.aarp.org/money/scams-fraud/cryptocurrency/",
       "phrases": [
-        "account had been locked due to unusual activity",
-        "click a link to verify the transaction",
-        "fraudulent activity on your account",
-        "transfer their funds for safekeeping",
-        "send a courier to your home",
-        "verify large purchases charged to your account",
-        "immediate follow-up call from the bank"
+        "promise to grow your money",
+        "pay high fees to withdraw",
+        "promise of fabulous returns",
+        "pressure you to pay in cryptocurrency",
+        "obtain it at specialized atms",
+        "deposit cash at a crypto kiosk"
       ],
       "typologies": [
-        "financial_impersonation",
-        "social_engineering"
-      ]
-    },
-    {
-      "id": "ftc-seasonal-job-scams-2026-12",
-      "title": "Holiday Job Postings and Seasonal Hiring Scams",
-      "summary": "Scammers post deceptive temporary and seasonal job listings on recruitment websites and social platforms to exploit job seekers. The schemes often request personal details or upfront payments under the guise of application processing and onboarding fees.",
-      "severity": "medium",
-      "source_name": "FTC",
-      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/12/looking-seasonal-work-steer-clear-job-scams",
-      "phrases": [
-        "looking for seasonal work",
-        "steer clear of job scams",
-        "opportunities for seasonal work",
-        "temporary work postings",
-        "spot and avoid job scams"
-      ],
-      "typologies": [
-        "job",
-        "social_engineering"
-      ]
-    },
-    {
-      "id": "ncsc-uk-sim-swap-fraud-2026-12",
-      "title": "SIM Swap Attacks Hijacking Phone Numbers to Intercept 2FA Codes",
-      "summary": "Criminals trick mobile carriers into porting consumer phone numbers to attacker-controlled SIM cards. Once redirected, attackers intercept incoming two-factor authentication codes and calls to compromise financial and online accounts.",
-      "severity": "high",
-      "source_name": "NCSC UK",
-      "source_url": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
-      "phrases": [
-        "sim swap fraud",
-        "how criminals use phone numbers",
-        "access your online accounts",
-        "warning signs to watch for",
-        "protect your phone number"
-      ],
-      "typologies": [
-        "financial_impersonation",
-        "social_engineering"
+        "investment",
+        "romance"
       ]
     }
   ],
   "keyword_delta": {
     "add_phrases": [
-      "account had been locked due to unusual activity",
-      "fraudulent activity on your account",
-      "transfer their funds for safekeeping",
-      "send a courier to your home",
-      "verify large purchases charged to your account",
-      "sim swap fraud",
-      "steer clear of job scams"
+      "put your money in a shoebox",
+      "mail it to him to protect it",
+      "mail cash to protect it",
+      "handing over their money or details",
+      "unauthorised access to your accounts",
+      "transfer funds to keep them safe",
+      "promise to grow your money",
+      "pay high fees to withdraw",
+      "pressure you to pay in cryptocurrency",
+      "deposit cash at a crypto kiosk"
     ],
     "add_compounds": [
       {
-        "label": "fake bank courier dispatch lure",
+        "label": "Mailed cash protection demand",
         "all": [
-          "courier",
-          "safekeeping",
-          "account"
+          "shoebox",
+          "mail",
+          "protect"
         ]
       },
       {
-        "label": "unusual activity transaction alert lure",
+        "label": "Crypto kiosk fee withdrawal lure",
         "all": [
-          "unusual",
-          "activity",
-          "verify"
+          "crypto",
+          "kiosk",
+          "withdraw"
         ]
       }
     ]
   },
-  "gemini_context_snippet": "Active consumer phone and SMS threats this week feature bank impersonation texts warning of locked accounts or unauthorized charges, followed by rapid phone calls demanding fund transfers or home courier pickups. Watch also for holiday seasonal job lures and SIM swap attacks aimed at intercepting one-time verification codes."
+  "gemini_context_snippet": "Watch for government impersonation schemes demanding physical cash sent by mail in shoeboxes to 'protect funds.' Be alert to holiday follow-up calls using breached credentials to manipulate bank transfers, alongside crypto investment lures demanding kiosk cash deposits or withdrawal unlock fees."
 }
