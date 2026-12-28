@@ -1,42 +1,24 @@
 {
   "schema_version": 1,
-  "bundle_id": "2026-12-21",
-  "published_at": "2026-12-21T15:10:06Z",
+  "bundle_id": "2026-12-28",
+  "published_at": "2026-12-28T12:00:00Z",
   "bulletins": [
     {
-      "id": "ftc-ferguson-shoebox-cash-2026-12",
-      "title": "Government Impersonators Demanding Cash Mailed in Shoeboxes",
-      "summary": "Scammers impersonating FTC officials, including Chairman Andrew Ferguson, contact consumers warning that their assets are at risk. They instruct targets to package physical cash inside a shoebox and mail it under the false promise of protecting their funds.",
+      "id": "aarp-bank-impersonation-courier-2026-12",
+      "title": "Bank Impersonation Alerts with Urgent Calls and Home Couriers",
+      "summary": "Scammers send urgent SMS notifications claiming the recipient's bank account has been locked or asking to verify unauthorized purchases. Responding prompts an immediate call from a fake fraud department instructing the victim to transfer funds for safekeeping or dispatching a physical courier to pick up cash and cards.",
       "severity": "high",
-      "source_name": "FTC",
-      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/12/scammers-are-still-pretending-be-chairman-andrew-ferguson",
+      "source_name": "AARP Fraud Watch",
+      "source_url": "https://www.aarp.org/money/scams-fraud/bank-impersonation-fake-text-messages-emails-calls/",
       "phrases": [
-        "put your money in a shoebox",
-        "mail it to him to protect it",
-        "pretending to be chairman andrew ferguson",
-        "protect your money",
-        "government imposter scams",
-        "mail cash to protect it"
-      ],
-      "typologies": [
-        "government",
-        "social_engineering"
-      ]
-    },
-    {
-      "id": "take-five-post-breach-holiday-impersonation-2026-12",
-      "title": "Post-Breach Account Takeover and Impersonation Calls",
-      "summary": "Criminals exploit personal data stolen in recent commercial cyber-attacks to pose as banks or service providers during the holiday season. Callers cite urgent security concerns to manipulate victims into revealing security codes or authorizing fund transfers.",
-      "severity": "high",
-      "source_name": "Take Five UK",
-      "source_url": "https://www.takefive-stopfraud.org.uk/news/stay-safe-from-fraud-this-christmas-take-five-warns-of-fraud-to-watch-out-for-following-cyber-attacks-on-businesses/",
-      "phrases": [
-        "handing over their money or details",
-        "unauthorised access to your accounts",
-        "trick people into handing over money",
-        "personal information stolen in cyber-attacks",
-        "transfer funds to keep them safe",
-        "verify your security details immediately"
+        "account has been locked due to unusual activity",
+        "verify large purchases charged to your account",
+        "transfer their funds for safekeeping",
+        "send a courier to your home",
+        "pick up your money and move it",
+        "immediate follow-up call from the bank",
+        "posing as bank security departments",
+        "click a link to verify the transaction"
       ],
       "typologies": [
         "financial_impersonation",
@@ -44,57 +26,82 @@
       ]
     },
     {
-      "id": "aarp-crypto-investment-kiosk-schemes-2026-12",
-      "title": "Crypto Investment and Kiosk Payment Exploitation",
-      "summary": "Scammers contact victims through fake romance or investment manager pitches, directing them to fraudulent crypto platforms promising unrealistic returns. When targets attempt to withdraw earnings, scammers demand steep fees or instruct them to deposit cash at physical cryptocurrency kiosks.",
+      "id": "csa-whatsapp-compromised-account-lures-2026-12",
+      "title": "Compromised WhatsApp Accounts Spreading Malicious Documents",
+      "summary": "Threat actors compromise WhatsApp accounts to deliver malicious files disguised as legitimate business documents to the victim's contacts. Opening these files allows attackers to hijack active web sessions, exfiltrate credentials, and monitor online banking activity.",
       "severity": "high",
-      "source_name": "AARP Fraud Watch",
-      "source_url": "https://www.aarp.org/money/scams-fraud/cryptocurrency/",
+      "source_name": "CSA Singapore",
+      "source_url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-013/",
       "phrases": [
-        "promise to grow your money",
-        "pay high fees to withdraw",
-        "promise of fabulous returns",
-        "pressure you to pay in cryptocurrency",
-        "obtain it at specialized atms",
-        "deposit cash at a crypto kiosk"
+        "distributed through compromised whatsapp accounts",
+        "disguised as legitimate business documents",
+        "downloading or opening unexpected files",
+        "hijack active whatsapp web sessions",
+        "monitor activities on affected devices",
+        "report unauthorised banking transactions",
+        "steal sensitive information including account credentials"
       ],
       "typologies": [
-        "investment",
-        "romance"
+        "social_engineering",
+        "tech_support"
+      ]
+    },
+    {
+      "id": "ftc-work-from-home-gig-scams-2026-12",
+      "title": "Unsolicited Work-From-Home and Remote Gig Text Offers",
+      "summary": "Fraudsters contact job seekers via unsolicited text messages and social media DMs advertising flexible, high-paying remote work. These fraudulent listings aim to steal personal information or induce targets into sending money for bogus training materials and equipment.",
+      "severity": "medium",
+      "source_name": "FTC",
+      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/12/avoiding-work-home-scams-holiday-season",
+      "phrases": [
+        "offering you a remote gig",
+        "respond to a random text",
+        "avoiding work-from-home scams",
+        "spot and avoid a work-at-home scam",
+        "temporary work postings",
+        "steer clear of job scams"
+      ],
+      "typologies": [
+        "job",
+        "social_engineering"
       ]
     }
   ],
   "keyword_delta": {
     "add_phrases": [
-      "put your money in a shoebox",
-      "mail it to him to protect it",
-      "mail cash to protect it",
-      "handing over their money or details",
-      "unauthorised access to your accounts",
-      "transfer funds to keep them safe",
-      "promise to grow your money",
-      "pay high fees to withdraw",
-      "pressure you to pay in cryptocurrency",
-      "deposit cash at a crypto kiosk"
+      "account has been locked due to unusual activity",
+      "verify large purchases charged to your account",
+      "transfer their funds for safekeeping",
+      "send a courier to your home",
+      "immediate follow-up call from the bank",
+      "pick up your money and move it",
+      "distributed through compromised whatsapp accounts",
+      "hijack active whatsapp web sessions",
+      "offering you a remote gig"
     ],
     "add_compounds": [
       {
-        "label": "Mailed cash protection demand",
+        "label": "Bank alert courier dispatch",
         "all": [
-          "shoebox",
-          "mail",
-          "protect"
+          "courier",
+          "safekeeping"
         ]
       },
       {
-        "label": "Crypto kiosk fee withdrawal lure",
+        "label": "Remote gig recruitment text",
         "all": [
-          "crypto",
-          "kiosk",
-          "withdraw"
+          "remote gig",
+          "text"
+        ]
+      },
+      {
+        "label": "WhatsApp document compromise",
+        "all": [
+          "whatsapp",
+          "attachment"
         ]
       }
     ]
   },
-  "gemini_context_snippet": "Watch for government impersonation schemes demanding physical cash sent by mail in shoeboxes to 'protect funds.' Be alert to holiday follow-up calls using breached credentials to manipulate bank transfers, alongside crypto investment lures demanding kiosk cash deposits or withdrawal unlock fees."
+  "gemini_context_snippet": "Watch for bank impersonation text lures warning of locked accounts or unauthorized charges that escalate to urgent phone calls and home courier cash-pickups. Be vigilant against remote work-from-home job recruitment arriving via unsolicited SMS messages and messaging app lures delivering malicious documents."
 }

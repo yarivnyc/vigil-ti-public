@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "bundle_id": "2026-12-21",
-  "published_at": "2026-12-21T12:00:00Z",
+  "bundle_id": "2026-12-28",
+  "published_at": "2026-12-28T12:00:00Z",
   "playbooks": {
     "travel": {
       "context_cues": [
@@ -40,7 +40,10 @@
         "trip abroad",
         "hostel reservation",
         "booking details",
-        "hostelworld"
+        "hostelworld",
+        "renewing your passport",
+        "passport services",
+        "department of state"
       ],
       "hits": [
         {
@@ -151,6 +154,14 @@
             "booking details"
           ],
           "high_confidence": true
+        },
+        {
+          "label": "fake passport services renewal site",
+          "all": [
+            "renewing your passport",
+            "department of state"
+          ],
+          "high_confidence": true
         }
       ],
       "gemini_snippet": "[TRAVEL_OTA] Recent traveler-targeted scripts: airline 'cancelled flight' rebooking-fee texts, fake airline refunds pushed to gift cards, timeshare-exit upfront fees, and travel-insurance claim 'processing fees'. Treat upfront fees, gift-card/wire refunds, and off-official-channel airline/booking support as high risk; tell the user to verify via the airline app or the number on their ticket."
@@ -207,7 +218,9 @@
         "order checkout",
         "holiday purchases",
         "social media ad",
-        "scam site"
+        "scam site",
+        "ads on social media",
+        "buyer protection"
       ],
       "hits": [
         {
@@ -525,7 +538,8 @@
         "temporary work",
         "job postings",
         "remote gig",
-        "job websites"
+        "job websites",
+        "blockchain and cryptocurrency company devops"
       ],
       "hits": [
         {
@@ -732,6 +746,22 @@
             "devops"
           ],
           "high_confidence": true
+        },
+        {
+          "label": "remote work seasonal job recruitment lure",
+          "all": [
+            "remote gig",
+            "work from home"
+          ],
+          "high_confidence": false
+        },
+        {
+          "label": "unsolicited holiday temporary job text",
+          "all": [
+            "seasonal work",
+            "temporary work"
+          ],
+          "high_confidence": false
         }
       ],
       "gemini_snippet": "[JOB_OTA] Watch for task/commission apps that require a deposit or 'recharge' to withdraw, recruiters moving to WhatsApp/Telegram, and any upfront fee for training, equipment, or a background check. Real jobs never charge to get hired."
@@ -792,7 +822,11 @@
         "safe account",
         "virus detected",
         "security pop up",
-        "call support"
+        "call support",
+        "captcha verification",
+        "paste commands",
+        "open a run box",
+        "clickfix"
       ],
       "hits": [
         {
@@ -989,6 +1023,22 @@
             "safe account"
           ],
           "high_confidence": true
+        },
+        {
+          "label": "clickfix fake captcha paste commands attack",
+          "all": [
+            "captcha",
+            "paste commands"
+          ],
+          "high_confidence": true
+        },
+        {
+          "label": "captcha security violation run box lure",
+          "all": [
+            "open a run box",
+            "captcha"
+          ],
+          "high_confidence": true
         }
       ],
       "gemini_snippet": "[TECH_OTA] Recent tech-support scams: fake antivirus/subscription 'refunds' that need remote access, and gift-card demands to fix a device. Real companies never cold-call about viruses or refunds."
@@ -1071,7 +1121,9 @@
         "cryptocurrency",
         "investment platform",
         "guaranteed returns",
-        "crypto kiosks"
+        "crypto kiosks",
+        "talk money",
+        "cryptocurrency investment"
       ],
       "hits": [
         {
@@ -1871,7 +1923,10 @@
         "federal agency",
         "chairman andrew ferguson",
         "protect your money",
-        "government imposter"
+        "government imposter",
+        "ftc chairman",
+        "shoebox",
+        "mail it to him"
       ],
       "hits": [
         {
@@ -2152,6 +2207,22 @@
             "mail it"
           ],
           "high_confidence": true
+        },
+        {
+          "label": "ftc chairman money in a shoebox scam",
+          "all": [
+            "money in a shoebox",
+            "chairman"
+          ],
+          "high_confidence": true
+        },
+        {
+          "label": "mail cash for safekeeping government imposter",
+          "all": [
+            "mail it to him to protect it",
+            "government"
+          ],
+          "high_confidence": true
         }
       ],
       "gemini_snippet": "[GOV_OTA] IRS/SSA plus 'digital arrest' / international warrant scripts: Interpol/Europol/consulate impersonators isolate victims ('house arrest', secrecy), push Bitcoin/crypto ATM payments or transfers to a 'safe'/'verification' account, and claim bank staff are compromised. Real agencies never demand gift cards, crypto, or ATM cash-ins. Also flag US credit-card digital-arrest imports: Amex/Wells Fargo 'fraud' calls that accuse a shame crime, warm-transfer to fake FBI/police, then Webex check-ins and orders not to enter a real station. Hang up; call the number on the card; tell someone — real digital arrest does not exist. [AARP] Also flag DMV/toll/traffic/parking smishing (pay link/QR/court hearing) and Medicare flex-card cold offers that ask for Medicare/SSN/bank data. Agencies do not text payment links; Medicare does not cold-issue flex cards."
@@ -2178,7 +2249,10 @@
         "charity campaign",
         "relief donation",
         "generous donors",
-        "charity support"
+        "charity support",
+        "crowdfunding campaigns",
+        "donations to crowdfunding",
+        "charitable organizations"
       ],
       "hits": [
         {
@@ -2255,6 +2329,14 @@
             "donate"
           ],
           "high_confidence": false
+        },
+        {
+          "label": "fake charity crowdfunding campaign impersonation",
+          "all": [
+            "donations to crowdfunding",
+            "charities"
+          ],
+          "high_confidence": true
         }
       ],
       "gemini_snippet": "[CHARITY_OTA] Fake disaster-relief and Red Cross appeals that demand gift cards or crypto. Give only via official sites you type yourself."
